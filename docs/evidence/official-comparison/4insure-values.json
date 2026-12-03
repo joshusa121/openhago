@@ -1,0 +1,170 @@
+[
+  {
+    "employee": "F01",
+    "pension": 19470,
+    "health": 38100,
+    "care": 5000,
+    "employment": 9540
+  },
+  {
+    "employee": "F02",
+    "pension": 19470,
+    "health": 38640,
+    "care": 5070,
+    "employment": 9670
+  },
+  {
+    "employee": "F03",
+    "pension": 19470,
+    "health": 53920,
+    "care": 7080,
+    "employment": 13500
+  },
+  {
+    "employee": "F04",
+    "pension": 19520,
+    "health": 71890,
+    "care": 9440,
+    "employment": 17990
+  },
+  {
+    "employee": "F05",
+    "pension": 95000,
+    "health": 71900,
+    "care": 9440,
+    "employment": 18000
+  },
+  {
+    "employee": "F06",
+    "pension": 95190,
+    "health": 72070,
+    "care": 9470,
+    "employment": 18040
+  },
+  {
+    "employee": "F07",
+    "pension": 95420,
+    "health": 72220,
+    "care": 9490,
+    "employment": 18080
+  },
+  {
+    "employee": "F08",
+    "pension": 118750,
+    "health": 89870,
+    "care": 11800,
+    "employment": 22500
+  },
+  {
+    "employee": "F09",
+    "pension": 142500,
+    "health": 107850,
+    "care": 14170,
+    "employment": 27000
+  },
+  {
+    "employee": "F10",
+    "pension": 166200,
+    "health": 125820,
+    "care": 16530,
+    "employment": 31490
+  },
+  {
+    "employee": "F11",
+    "pension": 166250,
+    "health": 125820,
+    "care": 16530,
+    "employment": 31500
+  },
+  {
+    "employee": "F12",
+    "pension": 166720,
+    "health": 126180,
+    "care": 16580,
+    "employment": 31590
+  },
+  {
+    "employee": "F13",
+    "pension": 167150,
+    "health": 126500,
+    "care": 16620,
+    "employment": 31670
+  },
+  {
+    "employee": "F14",
+    "pension": 167200,
+    "health": 126540,
+    "care": 16620,
+    "employment": 31680
+  },
+  {
+    "employee": "F15",
+    "pension": 190000,
+    "health": 143800,
+    "care": 18890,
+    "employment": 36000
+  },
+  {
+    "employee": "F16",
+    "pension": 237500,
+    "health": 179750,
+    "care": 23620,
+    "employment": 45000
+  },
+  {
+    "employee": "F17",
+    "pension": 313020,
+    "health": 236910,
+    "care": 31130,
+    "employment": 59310
+  },
+  {
+    "employee": "F18",
+    "pension": 313020,
+    "health": 236940,
+    "care": 31130,
+    "employment": 59310
+  },
+  {
+    "employee": "F19",
+    "pension": 313020,
+    "health": 287600,
+    "care": 37790,
+    "employment": 72000
+  },
+  {
+    "employee": "F20",
+    "pension": 313020,
+    "health": 359490,
+    "care": 47230,
+    "employment": 89990
+  },
+  {
+    "employee": "F21",
+    "pension": 313020,
+    "health": 359500,
+    "care": 47240,
+    "employment": 90000
+  },
+  {
+    "employee": "F22",
+    "pension": 313020,
+    "health": 359500,
+    "care": 47240,
+    "employment": 90000
+  },
+  {
+    "employee": "F23",
+    "pension": 313020,
+    "health": 503300,
+    "care": 66130,
+    "employment": 126000
+  },
+  {
+    "employee": "F24",
+    "pension": 313020,
+    "health": 503300,
+    "care": 66130,
+    "employment": 126000
+  }
+]

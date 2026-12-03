@@ -1,0 +1,13 @@
+[project]
+name = "openhago"
+version = "0.1.0"
+description = "Traceable Korean monthly wage withholding calculation"
+requires-python = ">=3.12"
+dependencies = ["openpyxl==3.1.5", "xlrd==2.0.2", "reportlab==4.4.10"]
+
+[tool.setuptools.package-data]
+openhago = ["fonts/*.ttf", "fonts/*.txt", "fonts/*.md"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

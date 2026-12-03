@@ -1,0 +1,84 @@
+{
+  "baseline": "a6ff15bb7d9ac8e6d56bb7ddbea49e1d5275d70b",
+  "target": "7ab12af9fe68cb6c305cd4d9d5d04ced37af1c0e",
+  "comparisons": [
+    {
+      "case": "original fictional 24 employees",
+      "employees": 24,
+      "numeric_cells": 912,
+      "a01": {
+        "귀속월": "2026-11",
+        "코드": "A01",
+        "④ 인원": 24,
+        "⑤ 총지급액": 125278799,
+        "⑥ 소득세 등": 11394490
+      },
+      "net_total": 102251369
+    },
+    {
+      "case": "synthetic table cells=0",
+      "employees": 24,
+      "numeric_cells": 912,
+      "a01": {
+        "귀속월": "2026-11",
+        "코드": "A01",
+        "④ 인원": 24,
+        "⑤ 총지급액": 125278799,
+        "⑥ 소득세 등": 3017570
+      },
+      "net_total": 111465929
+    },
+    {
+      "case": "synthetic table cells=999",
+      "employees": 24,
+      "numeric_cells": 912,
+      "a01": {
+        "귀속월": "2026-11",
+        "코드": "A01",
+        "④ 인원": 24,
+        "⑤ 총지급액": 125278799,
+        "⑥ 소득세 등": 3020550
+      },
+      "net_total": 111462659
+    },
+    {
+      "case": "synthetic table cells=1000",
+      "employees": 24,
+      "numeric_cells": 912,
+      "a01": {
+        "귀속월": "2026-11",
+        "코드": "A01",
+        "④ 인원": 24,
+        "⑤ 총지급액": 125278799,
+        "⑥ 소득세 등": 3025570
+      },
+      "net_total": 111457129
+    },
+    {
+      "case": "synthetic table cells=1009",
+      "employees": 24,
+      "numeric_cells": 912,
+      "a01": {
+        "귀속월": "2026-11",
+        "코드": "A01",
+        "④ 인원": 24,
+        "⑤ 총지급액": 125278799,
+        "⑥ 소득세 등": 3025580
+      },
+      "net_total": 111457119
+    },
+    {
+      "case": "synthetic table cells=1010",
+      "employees": 24,
+      "numeric_cells": 912,
+      "a01": {
+        "귀속월": "2026-11",
+        "코드": "A01",
+        "④ 인원": 24,
+        "⑤ 총지급액": 125278799,
+        "⑥ 소득세 등": 3025640
+      },
+      "net_total": 111457059
+    }
+  ]
+}

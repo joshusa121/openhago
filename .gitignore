@@ -1,0 +1,33 @@
+# 고객 자료와 병행 검증 원본·사본은 레포에 넣지 않는다
+verify/
+/work/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+*.egg-info/
+build/
+dist/
+outputs/
+
+# OS·편집기
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Dryforge working documents
+.dryforge/
+
+# 결과물·고객 자료 후보: 엑셀·PDF는 가상 예제 폴더와 법령 원본 증거 폴더만 추적한다.
+# (scripts/privacy_check.py가 같은 규칙으로 막는다)
+*.xlsx
+*.xls
+*.xlsm
+*.pdf
+!/examples/**/*.xlsx
+!/examples/**/*.xls
+!/examples/**/*.pdf
+!/data/withholding/sources/*.pdf

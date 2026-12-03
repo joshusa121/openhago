@@ -1,0 +1,15 @@
+* text=auto
+.gitattributes text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+*.txt text eol=lf
+data/withholding/*.csv text eol=lf
+data/withholding/*.json text eol=lf
+data/withholding/sources/* -text
+# Preserve whitespace in the downloaded legal source byte-for-byte.
+data/withholding/sources/*.html -whitespace
+data/withholding/sources/manifest.json text eol=lf
+.githooks/* text eol=lf
+scripts/install-hooks text eol=lf
+*.spec text eol=lf

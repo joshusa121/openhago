@@ -1,0 +1,506 @@
+[
+  {
+    "employee": "F01",
+    "ratio": 80,
+    "income_tax": 830,
+    "local_income_tax": 80,
+    "total": 910
+  },
+  {
+    "employee": "F01",
+    "ratio": 100,
+    "income_tax": 1040,
+    "local_income_tax": 100,
+    "total": 1140
+  },
+  {
+    "employee": "F01",
+    "ratio": 120,
+    "income_tax": 1240,
+    "local_income_tax": 120,
+    "total": 1360
+  },
+  {
+    "employee": "F02",
+    "ratio": 80,
+    "income_tax": 1000,
+    "local_income_tax": 100,
+    "total": 1100
+  },
+  {
+    "employee": "F02",
+    "ratio": 100,
+    "income_tax": 1250,
+    "local_income_tax": 120,
+    "total": 1370
+  },
+  {
+    "employee": "F02",
+    "ratio": 120,
+    "income_tax": 1500,
+    "local_income_tax": 150,
+    "total": 1650
+  },
+  {
+    "employee": "F03",
+    "ratio": 80,
+    "income_tax": 3530,
+    "local_income_tax": 350,
+    "total": 3880
+  },
+  {
+    "employee": "F03",
+    "ratio": 100,
+    "income_tax": 4420,
+    "local_income_tax": 440,
+    "total": 4860
+  },
+  {
+    "employee": "F03",
+    "ratio": 120,
+    "income_tax": 5300,
+    "local_income_tax": 530,
+    "total": 5830
+  },
+  {
+    "employee": "F04",
+    "ratio": 80,
+    "income_tax": 0,
+    "local_income_tax": 0,
+    "total": 0
+  },
+  {
+    "employee": "F04",
+    "ratio": 100,
+    "income_tax": 0,
+    "local_income_tax": 0,
+    "total": 0
+  },
+  {
+    "employee": "F04",
+    "ratio": 120,
+    "income_tax": 0,
+    "local_income_tax": 0,
+    "total": 0
+  },
+  {
+    "employee": "F05",
+    "ratio": 80,
+    "income_tax": 0,
+    "local_income_tax": 0,
+    "total": 0
+  },
+  {
+    "employee": "F05",
+    "ratio": 100,
+    "income_tax": 0,
+    "local_income_tax": 0,
+    "total": 0
+  },
+  {
+    "employee": "F05",
+    "ratio": 120,
+    "income_tax": 0,
+    "local_income_tax": 0,
+    "total": 0
+  },
+  {
+    "employee": "F06",
+    "ratio": 80,
+    "income_tax": 0,
+    "local_income_tax": 0,
+    "total": 0
+  },
+  {
+    "employee": "F06",
+    "ratio": 100,
+    "income_tax": 0,
+    "local_income_tax": 0,
+    "total": 0
+  },
+  {
+    "employee": "F06",
+    "ratio": 120,
+    "income_tax": 0,
+    "local_income_tax": 0,
+    "total": 0
+  },
+  {
+    "employee": "F07",
+    "ratio": 80,
+    "income_tax": 0,
+    "local_income_tax": 0,
+    "total": 0
+  },
+  {
+    "employee": "F07",
+    "ratio": 100,
+    "income_tax": 0,
+    "local_income_tax": 0,
+    "total": 0
+  },
+  {
+    "employee": "F07",
+    "ratio": 120,
+    "income_tax": 0,
+    "local_income_tax": 0,
+    "total": 0
+  },
+  {
+    "employee": "F08",
+    "ratio": 80,
+    "income_tax": 6210,
+    "local_income_tax": 620,
+    "total": 6830
+  },
+  {
+    "employee": "F08",
+    "ratio": 100,
+    "income_tax": 7770,
+    "local_income_tax": 770,
+    "total": 8540
+  },
+  {
+    "employee": "F08",
+    "ratio": 120,
+    "income_tax": 9320,
+    "local_income_tax": 930,
+    "total": 10250
+  },
+  {
+    "employee": "F09",
+    "ratio": 80,
+    "income_tax": 25550,
+    "local_income_tax": 2550,
+    "total": 28100
+  },
+  {
+    "employee": "F09",
+    "ratio": 100,
+    "income_tax": 31940,
+    "local_income_tax": 3190,
+    "total": 35130
+  },
+  {
+    "employee": "F09",
+    "ratio": 120,
+    "income_tax": 38320,
+    "local_income_tax": 3830,
+    "total": 42150
+  },
+  {
+    "employee": "F10",
+    "ratio": 80,
+    "income_tax": 99810,
+    "local_income_tax": 9980,
+    "total": 109790
+  },
+  {
+    "employee": "F10",
+    "ratio": 100,
+    "income_tax": 124770,
+    "local_income_tax": 12470,
+    "total": 137240
+  },
+  {
+    "employee": "F10",
+    "ratio": 120,
+    "income_tax": 149720,
+    "local_income_tax": 14970,
+    "total": 164690
+  },
+  {
+    "employee": "F11",
+    "ratio": 80,
+    "income_tax": 101770,
+    "local_income_tax": 10170,
+    "total": 111940
+  },
+  {
+    "employee": "F11",
+    "ratio": 100,
+    "income_tax": 127220,
+    "local_income_tax": 12720,
+    "total": 139940
+  },
+  {
+    "employee": "F11",
+    "ratio": 120,
+    "income_tax": 152660,
+    "local_income_tax": 15260,
+    "total": 167920
+  },
+  {
+    "employee": "F12",
+    "ratio": 80,
+    "income_tax": 33300,
+    "local_income_tax": 3330,
+    "total": 36630
+  },
+  {
+    "employee": "F12",
+    "ratio": 100,
+    "income_tax": 41630,
+    "local_income_tax": 4160,
+    "total": 45790
+  },
+  {
+    "employee": "F12",
+    "ratio": 120,
+    "income_tax": 49950,
+    "local_income_tax": 4990,
+    "total": 54940
+  },
+  {
+    "employee": "F13",
+    "ratio": 80,
+    "income_tax": 2800,
+    "local_income_tax": 280,
+    "total": 3080
+  },
+  {
+    "employee": "F13",
+    "ratio": 100,
+    "income_tax": 3510,
+    "local_income_tax": 350,
+    "total": 3860
+  },
+  {
+    "employee": "F13",
+    "ratio": 120,
+    "income_tax": 4210,
+    "local_income_tax": 420,
+    "total": 4630
+  },
+  {
+    "employee": "F14",
+    "ratio": 80,
+    "income_tax": 103720,
+    "local_income_tax": 10370,
+    "total": 114090
+  },
+  {
+    "employee": "F14",
+    "ratio": 100,
+    "income_tax": 129660,
+    "local_income_tax": 12960,
+    "total": 142620
+  },
+  {
+    "employee": "F14",
+    "ratio": 120,
+    "income_tax": 155590,
+    "local_income_tax": 15550,
+    "total": 171140
+  },
+  {
+    "employee": "F15",
+    "ratio": 80,
+    "income_tax": 10000,
+    "local_income_tax": 1000,
+    "total": 11000
+  },
+  {
+    "employee": "F15",
+    "ratio": 100,
+    "income_tax": 12510,
+    "local_income_tax": 1250,
+    "total": 13760
+  },
+  {
+    "employee": "F15",
+    "ratio": 120,
+    "income_tax": 15010,
+    "local_income_tax": 1500,
+    "total": 16510
+  },
+  {
+    "employee": "F16",
+    "ratio": 80,
+    "income_tax": 123610,
+    "local_income_tax": 12360,
+    "total": 135970
+  },
+  {
+    "employee": "F16",
+    "ratio": 100,
+    "income_tax": 154520,
+    "local_income_tax": 15450,
+    "total": 169970
+  },
+  {
+    "employee": "F16",
+    "ratio": 120,
+    "income_tax": 185420,
+    "local_income_tax": 18540,
+    "total": 203960
+  },
+  {
+    "employee": "F17",
+    "ratio": 80,
+    "income_tax": 269490,
+    "local_income_tax": 26940,
+    "total": 296430
+  },
+  {
+    "employee": "F17",
+    "ratio": 100,
+    "income_tax": 336870,
+    "local_income_tax": 33680,
+    "total": 370550
+  },
+  {
+    "employee": "F17",
+    "ratio": 120,
+    "income_tax": 404240,
+    "local_income_tax": 40420,
+    "total": 444660
+  },
+  {
+    "employee": "F18",
+    "ratio": 80,
+    "income_tax": 454960,
+    "local_income_tax": 45490,
+    "total": 500450
+  },
+  {
+    "employee": "F18",
+    "ratio": 100,
+    "income_tax": 568710,
+    "local_income_tax": 56870,
+    "total": 625580
+  },
+  {
+    "employee": "F18",
+    "ratio": 120,
+    "income_tax": 682450,
+    "local_income_tax": 68240,
+    "total": 750690
+  },
+  {
+    "employee": "F19",
+    "ratio": 80,
+    "income_tax": 598170,
+    "local_income_tax": 59810,
+    "total": 657980
+  },
+  {
+    "employee": "F19",
+    "ratio": 100,
+    "income_tax": 747720,
+    "local_income_tax": 74770,
+    "total": 822490
+  },
+  {
+    "employee": "F19",
+    "ratio": 120,
+    "income_tax": 897260,
+    "local_income_tax": 89720,
+    "total": 986980
+  },
+  {
+    "employee": "F20",
+    "ratio": 80,
+    "income_tax": 898250,
+    "local_income_tax": 89820,
+    "total": 988070
+  },
+  {
+    "employee": "F20",
+    "ratio": 100,
+    "income_tax": 1122820,
+    "local_income_tax": 112280,
+    "total": 1235100
+  },
+  {
+    "employee": "F20",
+    "ratio": 120,
+    "income_tax": 1347380,
+    "local_income_tax": 134730,
+    "total": 1482110
+  },
+  {
+    "employee": "F21",
+    "ratio": 80,
+    "income_tax": 849340,
+    "local_income_tax": 84930,
+    "total": 934270
+  },
+  {
+    "employee": "F21",
+    "ratio": 100,
+    "income_tax": 1061680,
+    "local_income_tax": 106160,
+    "total": 1167840
+  },
+  {
+    "employee": "F21",
+    "ratio": 120,
+    "income_tax": 1274010,
+    "local_income_tax": 127400,
+    "total": 1401410
+  },
+  {
+    "employee": "F22",
+    "ratio": 80,
+    "income_tax": 908670,
+    "local_income_tax": 90860,
+    "total": 999530
+  },
+  {
+    "employee": "F22",
+    "ratio": 100,
+    "income_tax": 1135840,
+    "local_income_tax": 113580,
+    "total": 1249420
+  },
+  {
+    "employee": "F22",
+    "ratio": 120,
+    "income_tax": 1363000,
+    "local_income_tax": 136300,
+    "total": 1499300
+  },
+  {
+    "employee": "F23",
+    "ratio": 80,
+    "income_tax": 2246190,
+    "local_income_tax": 224610,
+    "total": 2470800
+  },
+  {
+    "employee": "F23",
+    "ratio": 100,
+    "income_tax": 2807740,
+    "local_income_tax": 280770,
+    "total": 3088510
+  },
+  {
+    "employee": "F23",
+    "ratio": 120,
+    "income_tax": 3369280,
+    "local_income_tax": 336920,
+    "total": 3706200
+  },
+  {
+    "employee": "F24",
+    "ratio": 80,
+    "income_tax": 2041600,
+    "local_income_tax": 204160,
+    "total": 2245760
+  },
+  {
+    "employee": "F24",
+    "ratio": 100,
+    "income_tax": 2552010,
+    "local_income_tax": 255200,
+    "total": 2807210
+  },
+  {
+    "employee": "F24",
+    "ratio": 120,
+    "income_tax": 3062410,
+    "local_income_tax": 306240,
+    "total": 3368650
+  }
+]

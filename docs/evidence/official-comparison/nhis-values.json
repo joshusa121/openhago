@@ -1,0 +1,146 @@
+[
+  {
+    "employee": "F01",
+    "health": 38100,
+    "care": 5000,
+    "total": 43100
+  },
+  {
+    "employee": "F02",
+    "health": 38640,
+    "care": 5070,
+    "total": 43710
+  },
+  {
+    "employee": "F03",
+    "health": 53920,
+    "care": 7080,
+    "total": 61000
+  },
+  {
+    "employee": "F04",
+    "health": 71890,
+    "care": 9440,
+    "total": 81330
+  },
+  {
+    "employee": "F05",
+    "health": 71900,
+    "care": 9440,
+    "total": 81340
+  },
+  {
+    "employee": "F06",
+    "health": 72070,
+    "care": 9460,
+    "total": 81530
+  },
+  {
+    "employee": "F07",
+    "health": 72220,
+    "care": 9480,
+    "total": 81700
+  },
+  {
+    "employee": "F08",
+    "health": 89870,
+    "care": 11800,
+    "total": 101670
+  },
+  {
+    "employee": "F09",
+    "health": 107850,
+    "care": 14170,
+    "total": 122020
+  },
+  {
+    "employee": "F10",
+    "health": 125820,
+    "care": 16530,
+    "total": 142350
+  },
+  {
+    "employee": "F11",
+    "health": 125820,
+    "care": 16530,
+    "total": 142350
+  },
+  {
+    "employee": "F12",
+    "health": 126180,
+    "care": 16580,
+    "total": 142760
+  },
+  {
+    "employee": "F13",
+    "health": 126500,
+    "care": 16620,
+    "total": 143120
+  },
+  {
+    "employee": "F14",
+    "health": 126540,
+    "care": 16620,
+    "total": 143160
+  },
+  {
+    "employee": "F15",
+    "health": 143800,
+    "care": 18890,
+    "total": 162690
+  },
+  {
+    "employee": "F16",
+    "health": 179750,
+    "care": 23610,
+    "total": 203360
+  },
+  {
+    "employee": "F17",
+    "health": 236910,
+    "care": 31120,
+    "total": 268030
+  },
+  {
+    "employee": "F18",
+    "health": 236940,
+    "care": 31130,
+    "total": 268070
+  },
+  {
+    "employee": "F19",
+    "health": 287600,
+    "care": 37790,
+    "total": 325390
+  },
+  {
+    "employee": "F20",
+    "health": 359490,
+    "care": 47230,
+    "total": 406720
+  },
+  {
+    "employee": "F21",
+    "health": 359500,
+    "care": 47230,
+    "total": 406730
+  },
+  {
+    "employee": "F22",
+    "health": 359500,
+    "care": 47230,
+    "total": 406730
+  },
+  {
+    "employee": "F23",
+    "health": 503300,
+    "care": 66130,
+    "total": 569430
+  },
+  {
+    "employee": "F24",
+    "health": 503300,
+    "care": 66130,
+    "total": 569430
+  }
+]

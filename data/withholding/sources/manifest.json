@@ -1,0 +1,29 @@
+{
+  "2026-01.pdf": {
+    "url": "https://law.go.kr/LSW/flDownload.do?gubun=&flSeq=163142939&bylClsCd=110201",
+    "sha256": "497e87a725a250ee8bc9845a73a6cf21161179b9591486f7693267f93046c014",
+    "checked_on": "2026-12-01"
+  },
+  "2026-03.pdf": {
+    "url": "https://law.go.kr/flDownload.do?bylClsCd=110201&flSeq=163623339&gubun=",
+    "sha256": "5307b1d45c8f946ca2d54f10b1731b2ec8cfd1a26efb653673c13d660ae3b698",
+    "checked_on": "2026-12-01"
+  },
+  "36129.html": {
+    "url": "https://law.go.kr/LSW/lsRvsDocInfoR.do?lsiSeq=283631",
+    "sha256": "473660903432a0a25bda351e5deb73583e7378766be97162a81073cc4ecbf97a",
+    "checked_on": "2026-12-01"
+  },
+  "2026-01-law.html.gz": {
+    "url": "https://law.go.kr/LSW/lsInfoR.do?lsiSeq=282539&lsId=003956&efYd=20260101&chrClsCd=010202&ancYnChk=0",
+    "sha256": "fd574cbd3cdb553f76e160c268756bc0da5df42b39d034b64cacce9c6dc5e624",
+    "checked_on": "2026-12-01",
+    "compression": "gzip"
+  },
+  "history.html.gz": {
+    "url": "https://law.go.kr/LSW/lsRvsDocListP.do?lsId=003956&lsRvsGubun=all",
+    "sha256": "d6f75b20b6201237660216536c0f0547798f280706a90742ee9acd7fd74088b8",
+    "checked_on": "2026-12-01",
+    "compression": "gzip"
+  }
+}

@@ -1,0 +1,7 @@
+2026-12-02 Aside UI navigation excerpt
+- title: "NPS 국민연금공단 - 국민을 든든하게 연금을 튼튼하게" [url=https://www.nps.or.kr/main.do]
+  - link "4대보험료 계산기" [ref=e40]
+CALCULATOR_LINK javascript:void(0);
+- title: "NPS 국민연금공단 - 국민을 든든하게 연금을 튼튼하게" [url=https://www.nps.or.kr/main.do]
+      - link "4대보험료 계산기" [ref=e40] [focused]
+[system] popup opened: 4대사회보험료 모의계산>월 급여 (https://www.4insure.or.kr/pbiz/ntcn/inscSmlCalcView.do)

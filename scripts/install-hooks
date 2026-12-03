@@ -1,0 +1,3 @@
+#!/bin/sh
+# pre-commit 훅 설치 (한 줄): git config core.hooksPath .githooks
+cd "$(dirname "$0")/.." && git config core.hooksPath .githooks && echo "설치함: core.hooksPath=.githooks"
