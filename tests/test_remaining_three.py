@@ -11,7 +11,7 @@ from openhago import CalculationError, calculate
 from openhago import payroll
 from openhago.payroll import calculate_payroll, WARNING, DRAFT, EMPLOYMENT_NOTE
 from openhago.payroll_output import evidence_rows, export_payroll
-from openhago.withholding import WithholdingTable
+from openhago.withholding import WithholdingTable, LOW_WAGE_SOURCE, LOW_WAGE_NOTE
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -86,14 +86,38 @@ def test_non_collection_display_survives_csv_excel_and_audit(tmp_path):
 @pytest.mark.parametrize("wage", [0, 1, 700000, 769999])
 @pytest.mark.parametrize("day", ["2026-02-28", "2026-03-01"])
 def test_unlisted_lower_wages_are_not_fabricated_as_table_rows(wage, day):
-    # Annex 2 starts at 770,000. No direct extension rule was obtained.
-    with pytest.raises(CalculationError, match="outside the verified table range"):
-        calculate(wage, 1, 0, day)
+    # docs/15 found official guidance; the original Annex 2 rows stay unchanged.
+    result = calculate(wage, 1, 0, day)
+    assert (result.income_tax, result.local_income_tax) == (0, 0)
+    assert result.table_csv_row is result.table_interval is None
+    assert result.family_taxes == ()
+    assert result.source_url == LOW_WAGE_SOURCE
+    assert result.guidance_note == LOW_WAGE_NOTE
 
 
-def test_low_wage_pipeline_still_stops(tmp_path):
-    with pytest.raises(CalculationError, match="outside the verified table range"):
-        one_case(tmp_path, 769999)
+def test_low_wage_pipeline_records_official_guidance(tmp_path):
+    result = one_case(tmp_path, 769999)
+    row = result.ledger[0]
+    assert (row["소득세"], row["지방소득세"]) == (0, 0)
+    assert row["소득세 처리"] == LOW_WAGE_NOTE
+    assert row["참고 안내"] == EMPLOYMENT_NOTE  # U7 remains unresolved.
+    assert result.a01["④ 인원"] == 1 and result.a01["⑤ 총지급액"] == 769999
+    assert result.a01["⑥ 소득세 등"] == 0
+    assert LOW_WAGE_SOURCE in next(r for r in evidence_rows(result) if r["항목"] == "소득세")["출처 URL"]
+    output = export_payroll(result, tmp_path / "out", workplace_name="가상 저급여 검증")
+    audit = json.loads(next(output.glob("*.json")).read_text(encoding="utf-8"))
+    tax = audit["employees"][0]["tax"]
+    assert tax["table_csv_row"] is tax["table_interval"] is None
+    assert tax["family_taxes"] == [] and tax["source_url"] == LOW_WAGE_SOURCE
+    with next(output.glob("*_급여대장.csv")).open(encoding="utf-8-sig", newline="") as stream:
+        assert next(csv.DictReader(stream))["소득세 처리"] == LOW_WAGE_NOTE
+    book = load_workbook(next(output.glob("*.xlsx")), data_only=True)
+    try:
+        sheet = book["급여대장"]
+        headers = [c.value for c in sheet[2]]
+        assert sheet.cell(3, headers.index("소득세 처리") + 1).value == LOW_WAGE_NOTE
+    finally:
+        book.close()
 
 
 def injected_table_tax(monkeypatch, amount):

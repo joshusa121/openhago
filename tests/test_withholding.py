@@ -154,7 +154,7 @@ def test_no_intermediate_rounding_in_high_income_formula():
     assert (r.income_tax, r.local_before_truncation, r.local_income_tax) == (3026410, 302641, 302640)
 
 
-@pytest.mark.parametrize("wage", [0, 1, 769999, -1, 3500000.0, "3500000", True, None])
+@pytest.mark.parametrize("wage", [-1, 3500000.0, "3500000", True, None])
 def test_unverified_or_invalid_wage_stops(wage):
     with pytest.raises(CalculationError):
         calculate(wage, 1, 0, "2026-03-01")

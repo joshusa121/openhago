@@ -13,7 +13,7 @@ from .payroll_input import (EMPLOYEE_REQUIRED, EMPLOYEE_OPTIONAL, PAYMENT_REQUIR
                             PAYMENT_OPTIONAL, read_rows, validate_employees)
 from .withholding import CalculationError, calculate
 
-VERSION = "payroll-2026.4-u7note-20261203"
+VERSION = "payroll-2026.5-low-wage-20261205"
 WARNING = "미확인·신고 사용 불가"
 DRAFT = "초안·사람 확정 전"
 # 사용자 결정(2026-12-03): 이 한 가지 때문에는 '미확인·신고 사용 불가'를 붙이지 않고 안내만 붙인다.
@@ -274,6 +274,7 @@ def calculate_payroll(roster, payments, month, *, rounding=insurance.DEFAULT_ROU
         # The table calculator's displayed tax can precede Article 86 non-collection.
         # Keep the amount columns as actual withholding; explain the zero separately.
         record["소득세 처리"] = (
+            tax.guidance_note if tax.guidance_note else
             "간이세액 0원 (소액 부징수 전)" if tax.income_after_truncation == 0 else
             f"소액 부징수: {tax.income_after_truncation:,}원 → 0원" if tax.small_amount_non_collection else
             f"징수: {tax.income_tax:,}원")

@@ -202,6 +202,7 @@ def _export_revision(result, target, history, differences):
             + "\nA01 ④·⑤·⑥ 금액표만 제공. 지방소득세는 별도 참고표.\n"
               "소액 부징수 대상도 A01 ④·⑤에 포함하며, ⑥에는 부징수 적용 후 실제 소득세를 합산합니다.\n"
               "급여대장의 소득세 처리는 부징수 전 세액과 실제 공제액을 구분합니다.\n"
+              "770,000원 미만은 홈택스 저급여 안내에 따라 소득세·지방소득세 0원으로 처리하며, 표의 행을 확장하지 않습니다.\n"
               "실제 위하고 대조 미실시. 신고 제출·명세서 발송 기능 없음.\n"
             + f"사업장: {history['workplace_name'] or '표시 이름 누락'} / 결과 판: {revision} / 이전 판: {history['previous']}\n"
             + f"명세서 생성 {sum(bool(s['파일']) for s in slips)}명 / 미생성 {sum(not s['파일'] for s in slips)}명\n"

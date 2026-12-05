@@ -523,13 +523,14 @@ def test_xlsx_missing_first_cell_has_file_row_field(tmp_path, inputs):
         calculate_payroll(path, tmp_path / "payments.csv", "2026-11")
 
 
-def test_year_and_low_wage_stop_without_estimation(tmp_path, inputs):
+def test_unsupported_year_stops_and_low_wage_uses_official_guidance(tmp_path, inputs):
     with pytest.raises(CalculationError, match="귀속월"):
         run(tmp_path, inputs, "2027-01")
     inputs = one_employee(inputs)
     inputs[1][0]["금액"] = "769999"
-    with pytest.raises(CalculationError, match="조회 월급여액"):
-        run(tmp_path, inputs)
+    result = run(tmp_path, inputs)
+    assert result.ledger[0]["소득세"] == result.ledger[0]["지방소득세"] == 0
+    assert "홈택스 저급여 안내" in result.ledger[0]["소득세 처리"]
 
 
 def test_d01_sign_and_no_wage_effect(tmp_path, inputs):

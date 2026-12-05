@@ -12,6 +12,8 @@ from pathlib import Path
 import re
 
 DEFAULT_DATA = Path(__file__).resolve().parents[1] / "data" / "withholding"
+LOW_WAGE_SOURCE = "https://teht.hometax.go.kr/ui/sf/a/a/UTESFAAF99.xml"
+LOW_WAGE_NOTE = "홈택스 저급여 안내: 소득세 0원 (표 미수록 구간)"
 
 
 class CalculationError(ValueError):
@@ -57,15 +59,15 @@ class TaxResult:
     version: str
     source_url: str
     table_sha256: str
-    table_csv_row: int  # Physical CSV line number including header; high formula uses T10 row.
-    table_interval: tuple[int, int]  # Always [lower, upper); formula uses the T10 anchor.
-    family_taxes: tuple[int, ...]  # Original 11 cells, before child/family extrapolation.
+    table_csv_row: int | None  # None for official guidance outside the printed table.
+    table_interval: tuple[int, int] | None  # [lower, upper); None for guidance.
+    family_taxes: tuple[int, ...]  # Original 11 cells; empty when no table row is used.
     formula_interval: tuple[int, int | None] | None  # (lower, upper], None = unlimited.
     formula_sentence: str | None
     formula_addition: int
     formula_coefficient: Fraction
     family_adjustment: Fraction
-    table_tax: Fraction  # T, after high-income and family formulas, before child deduction.
+    table_tax: Fraction  # T before child deduction; official guidance supplies zero below the table.
     child_deduction: int
     after_child_deduction: Fraction  # max(0, T-C)
     after_ratio: Fraction  # Also income tax before truncation.
@@ -74,6 +76,7 @@ class TaxResult:
     income_tax: int
     local_before_truncation: Fraction
     local_income_tax: int
+    guidance_note: str | None = None
 
 
 @dataclass(frozen=True)
@@ -113,6 +116,8 @@ def _read_csv(path: Path):
 class WithholdingTable:
     """Load and validate a complete, verified dataset; missing ranges fail closed.
 
+    Below 770,000 won, explicit official Hometax guidance supplies zero without
+    extending the printed table. Other missing table ranges still fail closed.
     This implementation supports withholding dates in 2026 only. An open-ended
     current-version CSV record does not certify the rules for future tax years.
     """
@@ -204,7 +209,13 @@ class WithholdingTable:
             raise CalculationError("No unique verified version for withholding_date")
         v = candidates[0]
         high = None
-        if wage > 10_000_000:
+        # Hometax's official inquiry handler explicitly says no withholding below
+        # 1,060,000 won (docs/15). Use it only for the absent 0..769,999 range;
+        # preserve every original table row and fail closed on other missing data.
+        low_wage = wage < 770_000 and v.rows[0].lower == 770_000
+        if low_wage:
+            row = None
+        elif wage > 10_000_000:
             high = next((f for f in v.formulas if f.lower < wage and (f.upper is None or wage <= f.upper)), None)
             if high is None:
                 raise CalculationError("No verified formula for this wage")
@@ -215,9 +226,9 @@ class WithholdingTable:
                 raise CalculationError("Wage is outside the verified table range")
             row = v.rows[index]
         addition = Fraction(high.addition) + (wage - high.lower) * high.coefficient if high else Fraction(0)
-        family_adjustment = Fraction((row.taxes[9] - row.taxes[10]) * max(0, n - 11))
+        family_adjustment = Fraction((row.taxes[9] - row.taxes[10]) * max(0, n - 11)) if row else Fraction(0)
         # The common high-income addition cancels in T10-family minus T11-family.
-        table_tax = Fraction(row.taxes[min(n, 11) - 1]) + addition - family_adjustment
+        table_tax = Fraction(row.taxes[min(n, 11) - 1]) + addition - family_adjustment if row else Fraction(0)
         child_deduction = (0 if children == 0 else v.children[0] if children == 1
                            else v.children[1] + max(0, children - 2) * v.children[2])
         after_child = max(Fraction(0), table_tax - child_deduction)
@@ -227,12 +238,13 @@ class WithholdingTable:
         income = 0 if small else truncated
         local_before = Fraction(income, 10)
         return TaxResult(
-            wage, n, children, ratio, day, v.id, v.source_url, self.table_sha256,
-            row.csv_line, (row.lower, row.upper), row.taxes,
+            wage, n, children, ratio, day, v.id, LOW_WAGE_SOURCE if low_wage else v.source_url, self.table_sha256,
+            row.csv_line if row else None, (row.lower, row.upper) if row else None, row.taxes if row else (),
             (high.lower, high.upper) if high else None, high.sentence if high else None,
             high.addition if high else 0, high.coefficient if high else Fraction(0),
             family_adjustment, table_tax, child_deduction, after_child, after_ratio,
             truncated, small, income, local_before, _floor10(local_before),
+            LOW_WAGE_NOTE if low_wage else None,
         )
 
 

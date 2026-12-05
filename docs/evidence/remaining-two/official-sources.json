@@ -1,0 +1,82 @@
+{
+  "checked_on": "2026-12-05",
+  "hometax": {
+    "page_url": "https://hometax.go.kr/websquare/websquare.html?w2xPath=/ui/pp/index_pp.xml&tmIdx=41&tm2lIdx=4106000000&tm3lIdx=4106030000",
+    "source_url": "https://teht.hometax.go.kr/ui/sf/a/a/UTESFAAF99.xml",
+    "sha256": "e130c499ce9e78d60927115fc82c54867a81ecad3a1b63166ac03f3cbd81dadc",
+    "bytes": 47808,
+    "discovery": "Official index_pp.xml exposes txppWframe.getSrc(); the active public screen returned /ui/sf/a/a/UTESFAAF99.xml. The resource is served by teht.hometax.go.kr.",
+    "live_heading": "2026년 03월 1일부터 시행 되는 근로소득 간이세액표입니다.",
+    "excerpts": [
+      {
+        "first_line": 163,
+        "last_line": 186,
+        "text": " *  조회 함수  \n ****************************************/\nscwin.btnInquiry_onClick = function() {\n    var v_mmSnw = mmSnw.getValue();\n    var v_chldCnt = chldCnt.getValue();\n    var v_ddcTrgtFmlyCnt = ddcTrgtFmlyCnt.getValue();\n\n    if (!$c.util.nts_chkNumber(v_mmSnw)) {\n        alert(\"월급여는 숫자만 입력 가능합니다.\");\n        return;\n    }\n    if (v_mmSnw == \"\") {\n        alert(\"월급여는  필수 입력항목입니다.\");\n        mmSnw.focus();\n        return;\n    }\n    if (parseInt(v_mmSnw) < 1060000) {\n        alert(\"월급여 1,060,000원 미만은 원천징수할 세금이 없습니다.\");\n        return;\n    }\n    if (parseInt(v_chldCnt) >= parseInt(v_ddcTrgtFmlyCnt)) {\n        alert(\"8세 이상 20세 이하 자녀 수가 전체 공제대상 가족 수 보다 같거나 클 수 없습니다. 다시 선택해 주시기 바랍니다.\");\n        return;\n    }"
+      },
+      {
+        "first_line": 295,
+        "last_line": 297,
+        "text": "scwin.trigger178_onclick_ev = function() {\n    scwin.btnInquiry_onClick();\n};"
+      },
+      {
+        "first_line": 480,
+        "last_line": 483,
+        "text": "\t\t\t\t\t\t\t<xf:group id=\"group37721\" class=\"btn_wrap\" style=\"width:645px;\">\n                                <xf:group id=\"group376634\" style=\"margin-right: 60px;\" toolTip=\"\" class=\"txt_list\" tagname=\"ul\">\n\t\t\t\t\t\t\t        <w2:textbox id=\"textbox22892\" style=\"\" class=\"\" label=\"&lt;strong&gt;2026.3.1.&lt;/strong&gt; 이후\" tagname=\"li\" escape=\"false\" />\n                                </xf:group>"
+      },
+      {
+        "first_line": 499,
+        "last_line": 502,
+        "text": "                                <xf:group id=\"group37722\" style=\"margin-top: 10px;\" class=\"btn_wrap\">\n                                    <xf:group id=\"group37663\" style=\"\" toolTip=\"\" class=\"txt_list\" tagname=\"ul\">\n                                        <w2:textbox id=\"textbox22893\" style=\"\" class=\"\" label=\"&lt;strong&gt;2024.3.1. ~ 2026.2.28.&lt;/strong&gt;\" tagname=\"li\" escape=\"false\" />\n                                    </xf:group>"
+      },
+      {
+        "first_line": 659,
+        "last_line": 663,
+        "text": "\t\t\t\t\t\t\t\t\t<xf:group id=\"group3811\" style=\"\" class=\"search_btn\">\n\t\t\t\t\t\t\t\t\t\t<xf:group id=\"group3812\" style=\"\" class=\"btn\" tagname=\"span\">\n\t\t\t\t\t\t\t\t\t\t\t<xf:trigger id=\"trigger178\" style=\"\" alt=\"조회\" class=\"\" type=\"button\" ev:onclick=\"scwin.trigger178_onclick_ev\" title=\"조회\">\n\t\t\t\t\t\t\t\t\t\t\t\t<xf:label><![CDATA[조회]]></xf:label>\n\t\t\t\t\t\t\t\t\t\t\t</xf:trigger>"
+      }
+    ],
+    "limits": "The 700000-won UI snapshot showed the input, not the alert; screenshot timed out. This evidence is the downloaded official inquiry source and its explicit user-facing message, not a claimed screenshot of a zero result."
+  },
+  "other_downloads": [
+    {
+      "filename": "comwel-2024.pdf",
+      "url": "https://gg.pass.or.kr/bbs/files/board/10/files/dbb5130b6d87d6c2cbf440dd7de62489.pdf",
+      "sha256": "d5a27b62c3edc91564ae8ffb1c738372456bacfdcbdd77f3ba5a22bfaad0b689",
+      "bytes": 22276855,
+      "pdf_pages_examined": [
+        77,
+        85
+      ],
+      "finding": "Printed 62: actual remuneration withholding is distinguished from monthly assessment; rounding refers to monthly/settlement premiums. Printed 70 concerns declared final premiums."
+    },
+    {
+      "filename": "comwel-2025.pdf",
+      "url": "https://www.seoullabor.or.kr/portal/bbs/selectBbs.do?bbs_code=A1011&bbs_seq=1756",
+      "sha256": "6d2036e883263740d52ef68ac19b5874caa57a6ef78a6899f1f14cc42152875d",
+      "bytes": 27738516,
+      "pdf_pages_examined": [
+        77,
+        78
+      ],
+      "finding": "Image-only PDF: visually reviewed printed 63-64. Withholding uses actual remuneration; the rounding Q&A on printed 64 now explicitly concerns daily workers and assessed/settlement premiums."
+    },
+    {
+      "filename": "nts-2025-yearend.pdf",
+      "url": "https://www.nts.go.kr/comm/nttFileDownload.do?fileKey=b63fd12eec36895fef98e8222a6fb9b0",
+      "sha256": "b76fe7dfbe194f3e3e2a46e03df5f2f2faaa326cb1afecb559d8df4764112aab",
+      "bytes": 1811335,
+      "pdf_pages_examined": [
+        3,
+        9
+      ],
+      "finding": "28-page 2025 year-end guidance: monthly withholding follows the table; no explicit below-table rule found in the examined text."
+    },
+    {
+      "filename": "moel-2022-116.hwp",
+      "url": "https://www.moel.go.kr/common/downloadFile.do?file_seq=20221203466&bbs_seq=20221202070&bbs_id=19&file_ext=hwp",
+      "sha256": "e7923f7f91907f43174af9ef69a716d8f61f662670deb542dc8630ef99c9ca49",
+      "bytes": 45568,
+      "pdf_pages_examined": [],
+      "finding": "Notice 2022-116 defines payments to union workers as remuneration; its extracted preview has no withholding rounding rule."
+    }
+  ]
+}
